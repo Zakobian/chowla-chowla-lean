@@ -2,6 +2,14 @@ MIT License
 
 Copyright (c) 2026 Zakhar Shumaylov
 
+Scope: This MIT License applies to the Lean 4 source code, Lake configuration,
+and verification scripts in this repository. It excludes the three manuscript
+files (`PAPER_01_CHOWLA_CHOWLA_UNCONDITIONAL.md`,
+`paper/chowla_chowla_unconditional.tex`, and
+`paper/chowla_chowla_unconditional.pdf`), which are licensed separately under
+the Creative Commons Attribution 4.0 International License (CC-BY-4.0):
+https://creativecommons.org/licenses/by/4.0/
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights

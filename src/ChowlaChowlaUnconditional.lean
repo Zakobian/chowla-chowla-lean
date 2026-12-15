@@ -16,7 +16,7 @@
       Poisson summation and steepest-descent saddle expansion for all `H_d(q)`; paper Section 4).
 
   Every theorem below has no extra hypotheses, no custom axioms, and no `sorry`s;
-  `#print axioms` reports strictly a subset of `[propext, Classical.choice, Quot.sound]`.
+  `#print axioms` reports no axioms outside the standard three `[propext, Classical.choice, Quot.sound]`.
 -/
 
 import ChowlaChowlaDiffIndep
@@ -80,15 +80,15 @@ theorem chowla_chowla_single_degree_poly_ne_zero (d : ℕ) (hd : 3 ≤ d)
     P hP
 
 /-- Cubic specialization (`d = 3`, `H_3(q) = ∑_{n ≥ 1} q^(n^3)`, highlighted as an open question by
-Lipshitz–Rubel (1986) and previously proved and formalized in Lean 4 by J. Helminen, `jounih/pak-cubic-theta`, Nov. 2026). -/
+Lipshitz–Rubel (1991) and previously proved and formalized in Lean 4 by J. Helminen, `jounih/pak-cubic-theta`, Nov. 2026). -/
 theorem chowla_chowla_cubic :
     AlgebraicIndependent (RatFunc ℂ) (fun j : ℕ => chowlaJetGerm 3 j) :=
   chowla_cubic_algebraicIndependent_ratFunc
     analyticRateExpansionUniqueness_proved
     (chowla_poisson_saddle_expansion 3 (le_refl 3))
 
-/-- Quartic specialization (`d = 4`, `H_4(q) = ∑_{n ≥ 1} q^(n^4)`, previously proved by
-I. Pak, *Differential Transcendence of Cubic and Quartic Polynomial Series*, Nov. 2026). -/
+/-- Quartic specialization (`d = 4`, `H_4(q) = ∑_{n ≥ 1} q^(n^4)`, previously presented in
+I. Pak's AI-generated preprint *Differential Transcendence of Cubic and Quartic Polynomial Series*, Nov. 2026). -/
 theorem chowla_chowla_quartic :
     AlgebraicIndependent (RatFunc ℂ) (fun j : ℕ => chowlaJetGerm 4 j) :=
   chowla_single_degree_algebraicIndependent_ratFunc

@@ -5,9 +5,9 @@
 
   Sections:
   1. Ordered Rate Group `RateGroup d` with explicit `θ₀ = π / (4(d - 1))` rotated Lex order
-     and strict winning-saddle separation (`rotRe_active_pos`, `rotRe_active_gap`).
+     and strict winning-saddle separation (`rotRe_active_bounds`).
   2. Active Saddle Index `ActiveIdx d`, Zero Rate Collisions (`activeRate_injective`),
-     Finiteness Below Bounds, and PWO Support (`isPWO_of_rotRe_finite`).
+     Finiteness Below Bounds (`activeRange_finite_rotRe_le`), and PWO Support (`activeRange_isPWO`).
   3. Odd-`d` Summed Endpoint Borel Kernel `summedEndpointKernel` (holomorphicity, polynomial bound,
      Fubini swap `endpointSum_eq_laplace`, and `GevreySubring` membership).
   4. Canonical Formal Expansion `chowlaFormalSeries d hd j`, Sectorial Representatives,
@@ -16,8 +16,8 @@
      `chowla_poisson_saddle_expansion (d : ℕ) (hd : 3 ≤ d) : ChowlaPoissonSaddleExpansion d hd`.
 
   Target toolchain: Lean 4.36.0 + Mathlib v4.36.0 (`autoImplicit = false`,
-  `relaxedAutoImplicit = false`). Every public `#print` check reports strictly
-  `[propext, Classical.choice, Quot.sound]`.
+  `relaxedAutoImplicit = false`). Every public declaration depends on no axioms outside
+  the standard three `[propext, Classical.choice, Quot.sound]`.
 -/
 
 import ChowlaSaddleContour

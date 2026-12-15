@@ -5,8 +5,8 @@
   at `ν = 0`, and exact horizontal cut-jump limits + dominated bounds for strip-Cauchy.
 
   Target toolchain: Lean 4.36.0 + Mathlib v4.36.0 (`autoImplicit = false`,
-  `relaxedAutoImplicit = false`). Every public `#print` check reports strictly
-  `[propext, Classical.choice, Quot.sound]`.
+  `relaxedAutoImplicit = false`). Every public declaration depends on no axioms outside
+  the standard three `[propext, Classical.choice, Quot.sound]`.
 -/
 
 import ChowlaMorseCharts

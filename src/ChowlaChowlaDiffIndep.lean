@@ -5,8 +5,8 @@
   `{(q d/dq)^j H_d(q) : d ≥ 3, j ≥ 0}` is jointly algebraically independent over `ℂ(q)`.
 
   Target toolchain: Lean 4.36.0 + Mathlib v4.36.0 (`autoImplicit = false`,
-  `relaxedAutoImplicit = false`). Every public `#print` check reports strictly
-  `[propext, Classical.choice, Quot.sound]`.
+  `relaxedAutoImplicit = false`). Every public declaration depends on no axioms outside
+  the standard three `[propext, Classical.choice, Quot.sound]`.
 
   Architecture (5 modular sections):
   - **Section 1 (self-contained):** Complex-analytic `chowlaH`, `chowlaJet`,
@@ -39,7 +39,7 @@
     function-class uniqueness `AnalyticRateExpansionUniqueness` (paper Section 3,
     no mention of `chowlaH`), and the single `chowlaH`-specific Poisson + steepest-descent
     expansion obligation `ChowlaPoissonSaddleExpansion` (paper Section 4) — yielding flagship theorems for `d = 3` (cubic case by
-    J. Helminen (`jounih/pak-cubic-theta`, Nov. 2026), quartic case by I. Pak (`2611.01088v2`)), every `d ≥ 3`, and the full joint
+    J. Helminen (`jounih/pak-cubic-theta`, Nov. 2026), quartic case presented in I. Pak's AI-generated preprint (`2611.01088v2`)), every `d ≥ 3`, and the full joint
     family `{(d, j) : d ≥ 3, j ≥ 0}` over `RatFunc ℂ` and pointwise on `(0, 1)`.
     Release status: §§1–4 formal-side lemmas are 100% unconditional (`0` hypotheses); the
     analytic core is isolated non-circularly for Stage-2 unconditional discharge.
@@ -2188,7 +2188,7 @@ def HasExactRateExpansion (d : ℕ) {Γ : Type*} [AddCommGroup Γ] [LinearOrder 
 
 /--
 General one-scale Gevrey-amplitude & ordered-rate package (paper Section 2.5).
-Makes no mention of `chowlaH`: models any char-0 fraction field `Ld` of level-`1` sectorial
+Makes no mention of `chowlaH`: models any char-0 fraction field `Ld` of sectorial Gevrey-`M / (d - 1)`
 Gevrey amplitudes in the intrinsic ramified variable `u_d = (-log t)^(1 / lcm(d, 2(d-1)))`
 together with an ordered complex rate group `(Γ, val)`. By construction, `asymp` is coupled
 to the `hGevrey` witnesses `(Sx, Sy)` at every common ramification `M` via
@@ -2442,7 +2442,7 @@ theorem chowla_single_degree_poly_ne_zero
   exact hall ⟨t, ht.1, ht.2, hne⟩
 
 /-- **Cubic case (`d = 3`, `H_3(q) = ∑_{n ≥ 1} q^(n^3)`):**
-(Cubic `d = 3` case previously proved and formalized by J. Helminen; quartic `d = 4` case by I. Pak, `2611.01088v2`.)
+(Cubic `d = 3` case previously proved and formalized by J. Helminen; quartic `d = 4` case presented in I. Pak's AI-generated preprint, `2611.01088v2`.)
 Depends only on `AnalyticRateExpansionUniqueness` and the `d = 3` expansion `E`. -/
 theorem chowla_cubic_algebraicIndependent_ratFunc
     (hUniq : AnalyticRateExpansionUniqueness)

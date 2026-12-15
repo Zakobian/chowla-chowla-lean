@@ -4,8 +4,8 @@
   paper Section 3.4).
 
   Target toolchain: Lean 4.36.0 + Mathlib v4.36.0 (`autoImplicit = false`,
-  `relaxedAutoImplicit = false`). Every public `#print` check reports strictly
-  `[propext, Classical.choice, Quot.sound]`.
+  `relaxedAutoImplicit = false`). Every public declaration depends on no axioms outside
+  the standard three `[propext, Classical.choice, Quot.sound]`.
 
   Architecture:
   - **Stage-1 Import (transitive via `ChowlaMultisummation` → `ChowlaChowlaDiffIndep`):**

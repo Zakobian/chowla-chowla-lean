@@ -4,7 +4,7 @@ import ChowlaChowlaUnconditional
 # Axiom Verification Driver — Chowla–Chowla Conjecture (Unconditional)
 
 Run `lake env lean CheckAxioms.lean` after `lake build`.
-Every theorem below must depend strictly on a subset of Lean's three standard
+Every theorem below must depend on no axioms outside Lean's three standard
 foundational axioms: `[propext, Classical.choice, Quot.sound]`.
 -/
 
