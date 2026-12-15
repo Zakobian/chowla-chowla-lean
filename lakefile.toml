@@ -1,0 +1,33 @@
+name = "ChowlaChowla"
+version = "1.0.0"
+defaultTargets = ["ChowlaChowlaUnconditional"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "ChowlaChowlaUnconditional"
+srcDir = "src"
+roots = [
+  "ChowlaChowlaDiffIndep",
+  "ChowlaSectorGevrey",
+  "ChowlaHankelBorel",
+  "ChowlaMultisummation",
+  "ChowlaAmplitudeField",
+  "ChowlaAnalyticUniqueness",
+  "ChowlaPoissonSummation",
+  "ChowlaGevreyField",
+  "ChowlaGevreyLaplace",
+  "ChowlaSaddleGeometry",
+  "ChowlaMorseCharts",
+  "ChowlaSaddleKernels",
+  "ChowlaSaddleContour",
+  "ChowlaPoissonSaddle",
+  "ChowlaChowlaUnconditional",
+]
