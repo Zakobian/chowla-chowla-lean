@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit `#print axioms` for every public theorem/lemma across all 15 modules
+"""Audit `#print axioms` for every public theorem/lemma across all 16 modules
 (plus `chowla_poisson_saddle_expansion`), failing with non-zero exit if any
 declaration depends on any axiom outside `{propext, Classical.choice, Quot.sound}`.
 
@@ -33,6 +33,7 @@ MODULES = [
     "ChowlaSaddleContour",
     "ChowlaPoissonSaddle",
     "ChowlaChowlaUnconditional",
+    "ChowlaChowlaClassicalForm",
 ]
 
 
@@ -58,8 +59,8 @@ def main() -> int:
     repo_root = pathlib.Path(__file__).resolve().parent.parent
     src_dir = repo_root / "src"
     decls = discover_public_decls(src_dir)
-    if len(decls) != 277:
-        print(f"ERROR: expected 277 public declarations, discovered {len(decls)}", file=sys.stderr)
+    if len(decls) != 288:
+        print(f"ERROR: expected 288 public declarations, discovered {len(decls)}", file=sys.stderr)
         return 1
 
     lines = [f"import {mod}" for mod in MODULES]

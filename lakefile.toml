@@ -30,4 +30,5 @@ roots = [
   "ChowlaSaddleContour",
   "ChowlaPoissonSaddle",
   "ChowlaChowlaUnconditional",
+  "ChowlaChowlaClassicalForm",
 ]
